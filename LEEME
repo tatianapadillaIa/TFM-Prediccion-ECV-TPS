@@ -1,0 +1,23 @@
+# TFM – Predicción de enfermedades cardiovasculares
+
+Este repositorio contiene el código desarrollado para el Trabajo Fin de Máster
+"Predicción de enfermedades cardiovasculares mediante técnicas de aprendizaje automático".
+
+## Contenido
+- Notebook de Google Colab con:
+  - Preparación y análisis exploratorio de datos
+  - Entrenamiento de modelos (Regresión Logística y Random Forest)
+  - Evaluación, validación y optimización de modelos
+  - Ejemplo de implementación y serialización con joblib
+
+## Requisitos
+- Python 3
+- scikit-learn
+- pandas
+- numpy
+- matplotlib
+- seaborn
+- joblib
+
+## Ejecución
+El notebook puede ejecutarse directamente en Google Colab sin instalación adicional.
